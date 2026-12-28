@@ -11,7 +11,7 @@
 
 **Team Lead Unity Developer · VR Multiplayer · Architecture · AI-powered Tools**
 
-<a href="https://github.com/albasir10"><img src="https://img.shields.io/badge/GitHub-albasir10-14243D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+<a href="https://github.com/albatrondev"><img src="https://img.shields.io/badge/GitHub-albatrondev-14243D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
 <img src="https://img.shields.io/badge/Unity-C%23-1664AE?style=for-the-badge&logo=unity&logoColor=white" alt="Unity and C#" />
 <img src="https://img.shields.io/badge/VR-Multiplayer-173D78?style=for-the-badge" alt="VR multiplayer" />
 <img src="https://img.shields.io/badge/AI-MCP%20%26%20Automation-403B99?style=for-the-badge" alt="MCP and AI automation" />
@@ -58,6 +58,16 @@ Outside core gameplay development, I create **AI-assisted Unity tools** — from
 ## Featured projects & tools
 
 <table>
+<tr>
+<td width="47%"><a href="https://store.steampowered.com/app/5486390/"><img src="assets/omenwheel.jpg" alt="Omenwheel key art" width="100%" /></a></td>
+<td width="53%">
+<h3>Omenwheel — solo developer</h3>
+<p><b>Own game · Demo out on Steam</b></p>
+<p>A roguelite autobattler where a roulette wheel decides the battle, solo or in two-player online co-op. I built the whole game: combat, map, card systems, co-op, versioned saves, localization and a balance simulator. The demo came out one month after the first commit.</p>
+<p><b>Stack:</b> Unity 6, C#, URP, FishNet, Steam P2P, Claude Code, MCP.</p>
+<p><a href="https://store.steampowered.com/app/5486390/"><b>Play the demo on Steam ↗</b></a></p>
+</td>
+</tr>
 <tr>
 <td width="47%"><img src="assets/vr-multiplayer.png" alt="Concept art representing multiplayer VR development" width="100%" /></td>
 <td width="53%">
@@ -130,11 +140,11 @@ Outside core gameplay development, I create **AI-assisted Unity tools** — from
 <div align="center">
 
 <a href="mailto:strannoo1@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-263B60?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact via email" /></a>
-<a href="https://github.com/albasir10"><img src="https://img.shields.io/badge/GitHub-albasir10-263B60?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+<a href="https://github.com/albatrondev"><img src="https://img.shields.io/badge/GitHub-albatrondev-263B60?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
 <a href="https://u3d.as/4eLq"><img src="https://img.shields.io/badge/Unity%20Asset%20Store-Under%20Review-263B60?style=for-the-badge&logo=unity&logoColor=white" alt="Unity Asset Store listing under review" /></a>
 
 </div>
 
 ---
 
-<sub>Brand banner, logo and personal avatar belong to the albatron identity. Project cards are illustrative concepts, not screenshots or evidence of confidential commercial work. Contact me if you'd like to learn more about my work.</sub>
+<sub>Brand banner, logo and personal avatar belong to the albatron identity. Project cards, except Omenwheel, are illustrative concepts, not screenshots or evidence of confidential commercial work. Contact me if you'd like to learn more about my work.</sub>
