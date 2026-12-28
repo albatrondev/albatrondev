@@ -79,12 +79,9 @@ Outside core gameplay development, I create **AI-assisted Unity tools** — from
 </td>
 </tr>
 <tr>
-<td width="47%"><img src="assets/asset-store.png" alt="Concept illustration of a Unity Editor asset" width="100%" /></td>
-<td width="53%">
+<td colspan="2">
 <h3>Unity Asset Store — Under Review</h3>
 <p>Created a Unity asset and submitted it to the Asset Store for review. A developer-facing product built with an emphasis on reusable tooling and usability.</p>
-<p><a href="https://u3d.as/4eLq"><b>View Asset Store listing ↗</b></a></p>
-<p><sub>The listing may not be publicly accessible until Unity approves the asset.</sub></p>
 </td>
 </tr>
 <tr>
@@ -141,7 +138,6 @@ Outside core gameplay development, I create **AI-assisted Unity tools** — from
 
 <a href="mailto:strannoo1@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-263B60?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact via email" /></a>
 <a href="https://github.com/albatrondev"><img src="https://img.shields.io/badge/GitHub-albatrondev-263B60?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
-<a href="https://u3d.as/4eLq"><img src="https://img.shields.io/badge/Unity%20Asset%20Store-Under%20Review-263B60?style=for-the-badge&logo=unity&logoColor=white" alt="Unity Asset Store listing under review" /></a>
 
 </div>
 
